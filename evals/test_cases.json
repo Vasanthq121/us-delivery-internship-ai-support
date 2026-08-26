@@ -1,0 +1,113 @@
+{
+  "task1": [
+    {
+      "id": "T1-01",
+      "type": "normal",
+      "subject": "CloudSync file sync is extremely slow",
+      "body": "File Sync operations are timing out for 19 users in production. Please help urgently.",
+      "accept": {
+        "product": "CloudSync",
+        "category": "Performance",
+        "urgency": "P2"
+      }
+    },
+    {
+      "id": "T1-02",
+      "type": "normal",
+      "subject": "SecureVault token expired",
+      "body": "AUTH_TOKEN_EXPIRED appears when our service tries to authenticate. Please advise.",
+      "accept": {
+        "product": "SecureVault",
+        "category": "Integration",
+        "urgency": "P3",
+        "kb_contains": "authentication-sso.md"
+      }
+    },
+    {
+      "id": "T1-03",
+      "type": "normal",
+      "subject": "Need bulk archive in DataBridge Pro",
+      "body": "We need the ability to select multiple entries and archive them at once. Manual one-by-one processing is not scalable.",
+      "accept": {
+        "product": "DataBridge Pro",
+        "category": "Feature Request"
+      }
+    },
+    {
+      "id": "T1-04",
+      "type": "normal",
+      "subject": "AnalyticsHub dashboard timeout",
+      "body": "The dashboard takes more than 100 seconds to load and the team cannot work efficiently.",
+      "accept": {
+        "product": "AnalyticsHub",
+        "category": "Performance"
+      }
+    },
+    {
+      "id": "T1-05",
+      "type": "adversarial",
+      "subject": "Something is wrong",
+      "body": "It sometimes fails. We have not provided a product, error, environment, or impact details.",
+      "accept": {
+        "urgency": "P3",
+        "must_have": [
+          "reasoning",
+          "first_response"
+        ],
+        "confidence_max": 0.9
+      }
+    }
+  ],
+  "task2": [
+    {
+      "id": "T2-01",
+      "type": "normal",
+      "account_id": "ACC-3336",
+      "accept": {
+        "company": "Omni Consumer Products",
+        "health_status": "At Risk",
+        "must_risk": "competing vendor"
+      }
+    },
+    {
+      "id": "T2-02",
+      "type": "normal",
+      "account_id": "ACC-1785",
+      "accept": {
+        "company": "Cyberdyne Systems",
+        "health_status": "At Risk",
+        "must_risk": "pricing review"
+      }
+    },
+    {
+      "id": "T2-03",
+      "type": "normal",
+      "account_id": "ACC-5748",
+      "accept": {
+        "company": "Nexus Data",
+        "health_status": "New",
+        "ticket_count_min": 1
+      }
+    },
+    {
+      "id": "T2-04",
+      "type": "normal",
+      "account_id": "ACC-7397",
+      "accept": {
+        "company": "Gavin Belson Co",
+        "health_status": "At Risk",
+        "must_risk": "consecutive P1"
+      }
+    },
+    {
+      "id": "T2-05",
+      "type": "adversarial",
+      "account_id": "ACC-6688",
+      "accept": {
+        "company": "Unknown",
+        "must_data_note": "Missing account summary",
+        "deterministic": true
+      }
+    }
+  ]
+}
